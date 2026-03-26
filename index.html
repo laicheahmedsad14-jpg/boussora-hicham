@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boussora Hicham</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+color:white;
+text-align:center;
+background:#0f2027;
+overflow-x:hidden;
+}
+
+/* خلفية السيوف */
+
+.swords{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+z-index:-1;
+}
+
+.sword{
+position:absolute;
+font-size:40px;
+animation:fall 6s linear infinite;
+color:#00ffcc;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px) rotate(0deg);}
+100%{transform:translateY(110vh) rotate(360deg);}
+}
+
+/* الهيدر */
+
+header{
+padding:60px;
+}
+
+h1{
+font-size:45px;
+}
+
+header p{
+color:#00ffcc;
+font-size:20px;
+}
+
+/* صور زورو */
+
+.zoro-gallery{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.zoro-gallery img{
+width:220px;
+border-radius:15px;
+box-shadow:0 0 20px #00ffcc;
+transition:0.4s;
+}
+
+.zoro-gallery img:hover{
+transform:scale(1.2);
+}
+
+/* المقال */
+
+.card{
+background:rgba(0,0,0,0.6);
+padding:25px;
+margin:40px auto;
+border-radius:15px;
+max-width:700px;
+}
+
+footer{
+background:black;
+padding:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- السيوف -->
+<div class="swords">
+<div class="sword" style="left:10%">⚔</div>
+<div class="sword" style="left:25%">⚔</div>
+<div class="sword" style="left:40%">⚔</div>
+<div class="sword" style="left:60%">⚔</div>
+<div class="sword" style="left:75%">⚔</div>
+<div class="sword" style="left:90%">⚔</div>
+</div>
+
+<header>
+<h1>Boussora Hicham</h1>
+<p>✨ Welcome to my world ✨</p>
+</header>
+
+<div class="zoro-gallery">
+<img src="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FRoronoa_Zoro&ved=0CBYQjRxqFwoTCMi7vp2yvZMDFQAAAAAdAAAAABAI&opi=89978449/wp/wp6757563.jpg">
+<img src="https://wallpapercave.com/wp/wp9022735.jpg">
+<img src="https://wallpapercave.com/wp/wp9022740.jpg">
+</div>
+
+<div class="card">
+
+<h2>Life and Work</h2>
+
+<p>
+Life is a journey full of opportunities and challenges. Every day gives us a new chance to grow, learn, and improve ourselves. The most important thing is to keep moving forward and never lose hope.
+</p>
+
+<p>
+Work is an important part of life. Through work we build our future, gain experience, and discover our true abilities. Success does not come in one day; it comes from patience, effort, and determination.
+</p>
+
+<p>
+Sometimes the road is difficult, but every challenge teaches us something valuable. When we stay strong and focused, we can achieve our dreams step by step.
+</p>
+
+<p>
+Believe in yourself, work hard, and keep learning. A better future is built by those who never stop trying.
+</p>
+
+
+</div>
+
+<footer>
+<p>© 2026 Boussora Hicham</p>
+</footer>
+
+</body>
+</html>
